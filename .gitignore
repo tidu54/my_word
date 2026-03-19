@@ -1,0 +1,15 @@
+# IDE folder
+.vscode/
+.idea/
+
+# Build object
+*.o
+*.a
+
+# Test object
+my_world
+a.out
+test_pw
+unit_tests
+*.gcno
+*.gcda
